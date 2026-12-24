@@ -45,4 +45,15 @@ Email: batujonas.18@gmail.com | yagah1institute.edu@gmail.com
 - https://archive.ymsc.tsinghua.edu.cn/ (mathscidoc:2609.22001)
 - https://independent.academia.edu/batujjyagah
 
+## 9. Quantum Crash Rhythms and Combinatorial Triangles: A Compendium of Nine Novel Integer Sequences
+- **Author:** Batu J. J. Yagah
+- **Zenodo:** [https://doi.org/10.5281/zenodo.25542956](https://doi.org/10.5281/zenodo.25542956)
+- **Academia:** [https://independent.academia.edu/batujjyagah](https://independent.academia.edu/batujjyagah)
+
+## 10. THE GRADIENT-PAIR METHOD: A CALCULUS-BASED CONSTRUCTION FOR SOLVING QUADRATIC AND CUBIC EQUATIONS AND MAPPING PARABOLIC SYMMETRY
+- **Author:** Batu J. J. Yagah
+- **Zenodo:** [https://doi.org/10.5281/zenodo.24976678](https://doi.org/10.5281/zenodo.24976678)
+- **Academia:** [https://independent.academia.edu/batujjyagah](https://independent.academia.edu/batujjyagah)
+```
 © 2026 Batu J. J. Yagah
+
