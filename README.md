@@ -5,7 +5,7 @@ Department of Science and Mathematics, Diabene SHTS (GES), Ghana
 Email: batujonas.18@gmail.com | yagah1institute.edu@gmail.com 
 **ORCID:**https://orcid.org/0009-0008-1676-6584
 
-## Permanent Research Archive (8 Works)
+## Permanent Research Archive (Works)
 
 ### 1. A novel factorial adjustment method for testing divisibility by 2 and 5
 - https://zenodo.org/records/20280681
